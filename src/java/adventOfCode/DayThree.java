@@ -7,7 +7,7 @@ import java.nio.file.Path;
 import java.util.stream.Stream;
 
 public class DayThree {
-    private static final String INPUT_FILE = "day_three.txt";
+    private static final String INPUT_FILE = "input/day_three.txt";
 
     enum Cell {
         TREE('#'), GROUND('.');

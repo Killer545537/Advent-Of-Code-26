@@ -11,7 +11,7 @@ import java.util.function.Function;
 import java.util.stream.Collectors;
 
 public class DayTwo {
-    private static final String INPUT_FILE = "day_two.txt";
+    private static final String INPUT_FILE = "input/day_two.txt";
 
     enum Color {
         RED('r' ), ORANGE('o' ), YELLOW('y' ), GREEN('g' ), BLUE('b' ), VIOLET('v' );
